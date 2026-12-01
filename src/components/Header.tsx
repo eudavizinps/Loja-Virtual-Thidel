@@ -44,8 +44,8 @@ export default function Header() {
       }`}
     >
       <div
-        className={`max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 flex justify-between items-center relative transition-all duration-500 ${
-          isScrolled ? "py-3" : "py-4 lg:py-6"
+        className={`max-w-6xl mx-auto px-5 sm:px-6 lg:px-8 flex justify-between items-center relative transition-all duration-500 ${
+          isScrolled ? "py-2" : "py-3 lg:py-4"
         }`}
       >
         <button
@@ -71,7 +71,7 @@ export default function Header() {
             <img
               src="/logo.png"
               alt="Thidel Alfaiataria"
-              className={`h-14 md:h-16 w-auto max-w-none transition-all duration-500 ${
+              className={`h-12 md:h-14 w-auto max-w-none transition-all duration-500 ${
                 solid ? "opacity-100" : "brightness-0 invert opacity-90"
               }`}
             />

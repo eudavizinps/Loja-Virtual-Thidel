@@ -21,13 +21,13 @@ export default function GuiaDeMedidas() {
       <section className={sectionClass}>
         <dl className="max-w-3xl mx-auto border-t border-line">
           {measures.map(([name, how]) => (
-            <div key={name} className="grid sm:grid-cols-[12rem_1fr] gap-1 sm:gap-6 py-5 border-b border-line">
-              <dt className="font-serif text-2xl">{name}</dt>
+            <div key={name} className="grid sm:grid-cols-[12rem_1fr] gap-1 sm:gap-6 py-3 border-b border-line">
+              <dt className="font-serif text-xl">{name}</dt>
               <dd className="text-mut self-center">{how}</dd>
             </div>
           ))}
         </dl>
-        <div className="mt-12 text-center">
+        <div className="mt-8 text-center">
           <Link href="/contato" className={buttonClass}>
             Tirar dúvidas
           </Link>

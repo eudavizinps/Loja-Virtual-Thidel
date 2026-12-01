@@ -35,7 +35,7 @@ export default function Hero() {
   }, []);
 
   return (
-    <section className="relative h-[100svh] min-h-[620px] w-full overflow-hidden bg-grn">
+    <section className="relative h-[100svh] min-h-[520px] w-full overflow-hidden bg-grn">
       {slides.map((slide, index) => (
         <div
           key={index}
@@ -60,23 +60,23 @@ export default function Hero() {
         <span className="text-gold text-[11px] md:text-xs font-medium uppercase tracking-[3px] md:tracking-[5px] mb-4 md:mb-6 drop-shadow-md animate-fade-in-up">
           {slides[current].subtitle}
         </span>
-        <h1 className="font-serif text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-light mb-4 md:mb-6 tracking-tight drop-shadow-lg max-w-4xl leading-[1.1] animate-fade-in-up animation-delay-200 text-balance">
+        <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-light mb-4 md:mb-6 tracking-tight drop-shadow-lg max-w-4xl leading-[1.1] animate-fade-in-up animation-delay-200 text-balance">
           {slides[current].title}
         </h1>
-        <p className="max-w-md mx-auto text-sm md:text-base text-gray-200 mb-8 md:mb-10 drop-shadow-md animate-fade-in-up animation-delay-400">
+        <p className="max-w-md mx-auto text-sm md:text-base text-gray-200 mb-6 md:mb-8 drop-shadow-md animate-fade-in-up animation-delay-400">
           {slides[current].text}
         </p>
         
         <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 w-full max-w-xs sm:w-auto sm:max-w-none animate-fade-in-up animation-delay-600">
           <Link
             href="/loja"
-            className="bg-white text-ink hover:bg-gold hover:text-white transition-colors duration-300 px-8 py-4 text-xs font-medium tracking-[2.5px] uppercase"
+            className="bg-white text-ink hover:bg-gold hover:text-white transition-colors duration-300 px-7 py-3 text-xs font-medium tracking-[2.5px] uppercase"
           >
             Ver a Coleção
           </Link>
           <Link
             href="/contato"
-            className="border border-white text-white hover:bg-white hover:text-ink transition-colors duration-300 px-8 py-4 text-xs font-medium tracking-[2.5px] uppercase"
+            className="border border-white text-white hover:bg-white hover:text-ink transition-colors duration-300 px-7 py-3 text-xs font-medium tracking-[2.5px] uppercase"
           >
             Agendar Prova
           </Link>

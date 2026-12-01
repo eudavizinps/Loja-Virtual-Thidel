@@ -16,17 +16,17 @@ export default function SobMedida() {
     <>
       <PageHeader eyebrow="Alfaiataria" title="Sob medida" text="Do primeiro emprego ao dia do casamento. Caimento impecável." />
       <section className={sectionClass}>
-        <ol className="grid md:grid-cols-3 gap-10 md:gap-6">
+        <ol className="grid md:grid-cols-3 gap-8 md:gap-5">
           {steps.map((step, i) => (
             <li key={step.title}>
-              <img src={photo(step.image, 800)} alt="" loading="lazy" className="w-full aspect-[4/3] md:aspect-[4/5] object-cover mb-5" />
+              <img src={photo(step.image, 800)} alt="" loading="lazy" className="w-full aspect-[4/3] object-cover mb-4" />
               <span className="text-gold text-[11px] uppercase tracking-[3px]">Etapa {i + 1}</span>
-              <h2 className="font-serif text-2xl md:text-3xl font-light my-2">{step.title}</h2>
+              <h2 className="font-serif text-2xl font-light my-2">{step.title}</h2>
               <p className="text-mut">{step.text}</p>
             </li>
           ))}
         </ol>
-        <div className="mt-14 text-center">
+        <div className="mt-10 text-center">
           <Link href="/contato" className={buttonClass}>
             Agendar prova
           </Link>
