@@ -1,18 +1,15 @@
-import React from "react";
-import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Categories from "@/components/Categories";
 import FeaturedProducts from "@/components/FeaturedProducts";
-import Footer from "@/components/Footer";
+import Atelier from "@/components/Atelier";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-bg">
-      <Header />
+    <>
       <Hero />
       <Categories />
       <FeaturedProducts />
-      <Footer />
-    </main>
+      <Atelier />
+    </>
   );
 }

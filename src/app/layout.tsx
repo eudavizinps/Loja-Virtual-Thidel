@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Thidel — Alta Alfaiataria Masculina",
+  title: { default: "Thidel — Alta Alfaiataria Masculina", template: "%s | Thidel" },
   description: "Ternos, camisas e esporte fino masculinas com altos detalhes profissionais.",
 };
 
@@ -14,7 +16,9 @@ export default function RootLayout({
   return (
     <html lang="pt-BR">
       <body className="font-sans bg-bg text-ink font-light">
-        {children}
+        <Header />
+        <main className="min-h-screen">{children}</main>
+        <Footer />
       </body>
     </html>
   );

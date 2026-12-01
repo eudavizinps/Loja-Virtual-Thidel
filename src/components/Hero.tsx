@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Link from "next/link";
 
 const slides = [
   {
@@ -10,7 +11,7 @@ const slides = [
     text: "Ternos, camisas e esporte fino cortados com precisão em tecidos nobres.",
   },
   {
-    image: "https://images.unsplash.com/photo-1593030761757-71fae4630b14?q=80&w=2000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1729693457055-3f9ed99e1af4?q=80&w=2000&auto=format&fit=crop",
     title: "Elegância Casual",
     subtitle: "LINHA ESPORTE FINO",
     text: "Conforto sem abrir mão da sofisticação para o seu dia a dia.",
@@ -34,7 +35,7 @@ export default function Hero() {
   }, []);
 
   return (
-    <section className="relative h-screen w-full overflow-hidden bg-grn">
+    <section className="relative h-[100svh] min-h-[620px] w-full overflow-hidden bg-grn">
       {slides.map((slide, index) => (
         <div
           key={index}
@@ -55,30 +56,30 @@ export default function Hero() {
       ))}
 
       {/* Content */}
-      <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-6 text-white pt-20">
-        <span className="text-gold text-[11px] md:text-xs font-medium uppercase tracking-[5px] mb-6 drop-shadow-md animate-fade-in-up">
+      <div key={current} className="absolute inset-0 flex flex-col items-center justify-center text-center px-6 text-white pt-16">
+        <span className="text-gold text-[11px] md:text-xs font-medium uppercase tracking-[3px] md:tracking-[5px] mb-4 md:mb-6 drop-shadow-md animate-fade-in-up">
           {slides[current].subtitle}
         </span>
-        <h1 className="font-serif text-5xl md:text-7xl lg:text-8xl font-light mb-6 tracking-tight drop-shadow-lg max-w-4xl leading-[1.1] animate-fade-in-up animation-delay-200 text-balance">
+        <h1 className="font-serif text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-light mb-4 md:mb-6 tracking-tight drop-shadow-lg max-w-4xl leading-[1.1] animate-fade-in-up animation-delay-200 text-balance">
           {slides[current].title}
         </h1>
-        <p className="max-w-md mx-auto text-sm md:text-base text-gray-200 mb-10 drop-shadow-md animate-fade-in-up animation-delay-400">
+        <p className="max-w-md mx-auto text-sm md:text-base text-gray-200 mb-8 md:mb-10 drop-shadow-md animate-fade-in-up animation-delay-400">
           {slides[current].text}
         </p>
         
-        <div className="flex flex-col sm:flex-row gap-4 animate-fade-in-up animation-delay-600">
-          <a
-            href="#loja"
+        <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 w-full max-w-xs sm:w-auto sm:max-w-none animate-fade-in-up animation-delay-600">
+          <Link
+            href="/loja"
             className="bg-white text-ink hover:bg-gold hover:text-white transition-colors duration-300 px-8 py-4 text-xs font-medium tracking-[2.5px] uppercase"
           >
             Ver a Coleção
-          </a>
-          <a
-            href="#atelier"
+          </Link>
+          <Link
+            href="/contato"
             className="border border-white text-white hover:bg-white hover:text-ink transition-colors duration-300 px-8 py-4 text-xs font-medium tracking-[2.5px] uppercase"
           >
             Agendar Prova
-          </a>
+          </Link>
         </div>
       </div>
 
