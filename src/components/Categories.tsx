@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { categories, photo } from "@/data/products";
+import { categories } from "@/data/products";
 import { Heading, sectionClass } from "./ui";
 
 export default function Categories() {
@@ -19,7 +19,7 @@ export default function Categories() {
             className="group relative aspect-[3/4] lg:aspect-[4/5] overflow-hidden bg-bg2 flex items-end p-3 sm:p-5"
           >
             <img
-              src={photo(item.image, 800)}
+              src={item.image}
               alt=""
               loading="lazy"
               className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"

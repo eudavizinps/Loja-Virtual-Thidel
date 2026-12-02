@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import ProductGrid from "@/components/ProductCard";
 import { Heading, PageHeader, buttonClass, outlineButtonClass, sectionClass } from "@/components/ui";
-import { categoryTitle, mailto, money, photo, products } from "@/data/products";
+import { categoryTitle, mailto, money, products } from "@/data/products";
 
 type Props = { params: { slug: string } };
 
@@ -22,7 +22,7 @@ export default function Produto({ params }: Props) {
     <>
       <PageHeader eyebrow={categoryTitle(product.category)} title={product.name} />
       <section className={`${sectionClass} md:!pt-8 grid md:grid-cols-2 gap-8 lg:gap-12 items-start`}>
-        <img src={photo(product.image, 1200)} alt={product.name} className="w-full max-w-xs mx-auto md:mr-0 aspect-[4/5] object-cover bg-bg2" />
+        <img src={product.image} alt={product.name} className="w-full max-w-xs mx-auto md:mr-0 aspect-[4/5] object-cover bg-bg2" />
         <div className="md:sticky md:top-24">
           {product.price ? (
             <>

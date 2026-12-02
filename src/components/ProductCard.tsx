@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Plus } from "lucide-react";
-import { categoryTitle, money, photo, products } from "@/data/products";
+import { categoryTitle, money, products } from "@/data/products";
 
 function ProductCard({ product }: { product: (typeof products)[number] }) {
   return (
@@ -12,7 +12,7 @@ function ProductCard({ product }: { product: (typeof products)[number] }) {
           </span>
         )}
         <img
-          src={photo(product.image, 600)}
+          src={product.image}
           alt={product.name}
           loading="lazy"
           className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
